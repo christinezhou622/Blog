@@ -1,0 +1,69 @@
+** start of index.html **
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog Post Card</title>
+    <link rel="stylesheet"href="styles.css">
+</head>
+<body>
+<div class="blog-post-card">
+<img class="post-img"src="https://cdn.freecodecamp.org/curriculum/labs/cover-photo.jpg"alt="Cover photo for the blog post">
+<div class="post-content">
+<h2 class="post-title">My First Blog Post</h2>
+<p class="post-excerpt">This blog post gives a short introduction to my journey into web development and what I've learned so far.</p>
+<a class="read-more">Read More</a>
+</div>
+</div>
+</body>
+</html>
+
+** end of index.html **
+
+** start of styles.css **
+
+.blog-post-card{
+background-color:white;
+border-radius:10px;
+width:320px;
+text-align:left;
+margin:40px auto;
+overflow:hidden;
+}
+
+.post-img{
+  width:100%;
+  display:block;
+  border-bottom:2px solid #ddd;
+}
+
+.post-content{
+  padding:16px;
+}
+
+.post-title{
+  color:green;
+  margin:12px 0;
+}
+
+.post-excerpt{
+  color:blue;
+  margin:12px 0;
+}
+
+.read-more{
+display:inline-block; text-decoration:none;
+  color:white;  background-color:#3498db;
+  padding:10px 16px;
+  margin:12px 0;
+ border-radius:6px; transition:background-color 0.3s ease;
+}
+
+.read-more:hover{
+  background-color:#217dbb;
+}
+
+** end of styles.css **
+
